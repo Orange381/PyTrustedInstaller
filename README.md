@@ -1,0 +1,2 @@
+# PyTrustedInstaller
+使用Python轻松使用TrustedInstaller运行系统命令！
